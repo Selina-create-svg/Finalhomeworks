@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Orange Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <!-- Orange Menu -->
+    <div class="menu-container contact-menu">
+
+        <button class="menu-toggle" id="menuToggle">
+            <img src="img/orange.png" alt="Menu">
+        </button>
+
+
+        <nav class="menu" id="menu">
+
+            <a href="index.html">HOME</a>
+
+            <a href="index.html#about">ABOUT</a>
+
+            <details class="menu-dropdown">
+                <summary>WORKS</summary>
+
+                <div class="submenu">
+                    <a href="works.html">All Works</a>
+                    <a href="works.html#freshman-menu">Freshman</a>
+                    <a href="works.html#sophomore-menu">Sophomore</a>
+                    <a href="works.html#junior-menu">Junior</a>
+                </div>
+            </details>
+
+            <a href="contact.html">CONTACT</a>
+
+        </nav>
+
+
+    </div>
+    <main>
+
+        <!-- Contact Me Section -->
+        <section class="contact-page">
+
+        </section>
+
+    </main>
+    <script>
+        const menuToggle = document.querySelector("#menuToggle");
+        const menu = document.querySelector("#menu");
+
+        menuToggle.addEventListener("click", () => {
+            menu.classList.toggle("active");
+
+            const isOpen = menu.classList.contains("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+        });
+    </script>
+</body>
+
+</html>
