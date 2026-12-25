@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .hero-bg {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            overflow: visible;
+        }
+
+        .about {
+            width: 100%;
+            min-height: 100vh;
+
+            background-image: url("img/about.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            position: relative;
+            padding: 50px;
+        }
+
+        /* 所有圖片共用定位設定 */
+        .layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Background：最底層 */
+        .background {
+            z-index: 1;
+        }
+
+        /* Character：人物與貓咪 */
+        .character {
+            position: absolute;
+            width: 300px;
+            top: 10%;
+            left: 65%;
+            z-index: 2;
+        }
+
+        .cat {
+            position: absolute;
+            width: 300px;
+            top: 25%;
+            left: 16%;
+            z-index: 2;
+        }
+
+        /* Clouds*/
+        .clouds {
+            position: absolute;
+            width: 100%;
+            height: auto;
+
+            top: 31%;
+            left: 0;
+
+            object-fit: contain;
+            z-index: 3;
+            pointer-events: none;
+            will-change: transform;
+        }
+
+        .go-button {
+            position: absolute;
+            left: 50%;
+            top: 68%;
+            transform: translate(-50%, -50%);
+            z-index: 4;
+            display: block;
+        }
+
+        .go-button img {
+            width: 200px;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        /* Hover Effect */
+        .go-button:hover img {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Main Content -->
+    <main>
+        <section class="hero">
+
+            <!-- Background -->
+            <img src="img/background.jpg" class="layer hero-bg" alt="">
+
+            <!-- GO Button -->
+            <a href="#about" class="go-button">
+                <img src="img/button.png" alt="About Me">
+            </a>
+
+            <img src="img/character.png" class="character" alt="">
+
+            <img src="img/cat.png" class="cat" alt="">
+
+            <!-- Clouds -->
+            <img src="img/clouds.png" class="layer clouds" alt="">
+        </section>
+
+        <!-- About Me 區域 -->
+        <section class="about" id="about">
+
+            <!-- Hamburger Menu -->
+            <div class="menu-container">
+
+                <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">
+                    <img src="img/orange.png" alt="">
+                </button>
+
+
+                <nav class="menu" id="menu">
+
+                    <a href="index.html">HOME</a>
+
+                    <a href="index.html#about">ABOUT</a>
+
+                    <details class="menu-dropdown">
+                        <summary>WORKS</summary>
+
+                        <div class="submenu">
+                            <a href="works.html">All Works</a>
+                            <a href="works.html#freshman-menu">Freshman</a>
+                            <a href="works.html#sophomore-menu">Sophomore</a>
+                            <a href="works.html#junior-menu">Junior</a>
+                        </div>
+                    </details>
+
+                    <a href="contact.html">CONTACT</a>
+
+                </nav>
+
+            </div>
+            <!-- 之後可以放自我介紹、個人插畫等內容 -->
+            <!-- Character -->
+            <img src="img/character02.png" class="about-character" alt="">
+
+            <!-- Cat -->
+            <img src="img/cat02.png" class="about-cat" alt="">
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top" aria-label="Back to top">
+        ↑
+    </a>
+</body>
+
+<!-- Footer -->
+<footer>
+</footer>
+
+</html>

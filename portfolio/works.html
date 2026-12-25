@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Works | Orange Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .year-selector {
+            position: relative;
+            width: 100%;
+            height: 500px;
+        }
+
+        .year-card {
+            position: absolute;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .year-card img:first-child {
+            width: 190px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .year-button {
+            width: 250px;
+        }
+
+        .year-card:nth-child(1) {
+            left: 15%;
+            top: 50%;
+        }
+
+        .year-card:nth-child(2) {
+            left: 43%;
+            top: 75%;
+        }
+
+        .year-card:nth-child(3) {
+            right: 20%;
+            top: 30%;
+        }
+
+        /* 大一作品選單高度 */
+        #freshman-menu .category-container {
+            min-height: 1000px;
+        }
+
+        /* 大二作品選單高度 */
+        #sophomore-menu .category-container {
+            min-height: 1000px;
+        }
+
+        /* 大三作品選單高度 */
+        #junior-menu .category-container {
+            min-height: 700px;
+        }
+
+        /* 大一與大二之間的距離 */
+        #freshman-menu {
+            margin-bottom: 100px;
+        }
+
+        /* 大二與大三之間的距離 */
+        #sophomore-menu {
+            margin-bottom: 200px;
+        }
+
+        /* 大三與頁尾之間的距離 */
+        #junior-menu {
+            margin-bottom: 50px;
+        }
+
+        .category-container {
+            position: relative;
+            width: 100%;
+            min-height: 600px;
+        }
+
+        /* 上排三個 */
+        .item-3d {
+            position: absolute;
+            left: 3%;
+            top: 0;
+            width: 30%;
+        }
+
+        .item-painting {
+            position: absolute;
+            left: 32%;
+            top: 0;
+            width: 35%;
+        }
+
+        .item-design {
+            position: absolute;
+            right: 3%;
+            top: 0;
+            width: 30%;
+        }
+
+        /* 下排兩個 */
+        .item-hand {
+            position: absolute;
+            left: 4%;
+            top: 500px;
+            width: 35%;
+        }
+
+        .item-beyond {
+            position: absolute;
+            right: 26%;
+            top: 500px;
+            width: 40%;
+        }
+
+        .item-ui {
+            position: absolute;
+            right: 0.5%;
+            top: 550px;
+            width: 40%;
+        }
+
+        /* 大二的 beyond the class */
+        #sophomore-menu .item-beyond {
+            left: 35%;
+            top: 530px;
+            width: 35%;
+        }
+
+        #sophomore-menu .item-beyond {
+            z-index: 2;
+        }
+
+        #sophomore-menu .item-ui {
+            z-index: 1;
+        }
+
+        #junior-menu .item-design {
+            left: 5%;
+            top: 10px;
+            width: 35%;
+        }
+
+        #junior-menu .item-beyond {
+            left: 65%;
+            top: 20px;
+            width: 35%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="menu-container works-menu">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">
+            <img src="img/orange.png" alt="">
+        </button>
+
+
+        <nav class="menu" id="menu">
+
+            <a href="index.html">HOME</a>
+
+            <a href="index.html#about">ABOUT</a>
+
+            <details class="menu-dropdown">
+                <summary>WORKS</summary>
+
+                <div class="submenu">
+                    <a href="works.html">All Works</a>
+                    <a href="works.html#freshman-menu">Freshman</a>
+                    <a href="works.html#sophomore-menu">Sophomore</a>
+                    <a href="works.html#junior-menu">Junior</a>
+                </div>
+            </details>
+
+            <a href="contact.html">CONTACT</a>
+
+        </nav>
+
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Works Cover -->
+        <section class="works-cover">
+
+            <div class="year-selector">
+
+                <a href="#freshman-menu" class="year-card">
+                    <img src="img/大一縮圖.png" alt="大一作品">
+                    <img src="img/grade_btn01.png" alt="Freshman" class="year-button">
+                </a>
+
+                <a href="#sophomore-menu" class="year-card">
+                    <img src="img/大二縮圖.png" alt="大二作品">
+                    <img src="img/grade_btn02.png" alt="Sophomore" class="year-button">
+                </a>
+
+                <a href="#junior-menu" class="year-card">
+                    <img src="img/大三縮圖.png" alt="大三作品">
+                    <img src="img/grade_btn03.png" alt="Junior" class="year-button">
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Freshman Section -->
+        <section id="freshman-menu">
+            <div class="category-container">
+
+                <div class="category-item item-3d" data-gallery="3d">
+                    <img src="img/大一選項01.png" alt="3D Modeling">
+                </div>
+
+                <div class="category-item item-painting" data-gallery="painting">
+                    <img src="img/大一選項02.png" alt="Digital Painting">
+                </div>
+
+                <div class="category-item item-design" data-gallery="design">
+                    <img src="img/大一選項03.png" alt="Design">
+                </div>
+
+                <div class="category-item item-hand" data-gallery="hand">
+                    <img src="img/大一選項04.png" alt="hand-drawn">
+                </div>
+
+                <div class="category-item item-beyond" data-gallery="beyond">
+                    <img src="img/大一選項05.png" alt="beyond the class">
+                </div>
+
+            </div>
+        </section>
+
+        <section id="sophomore-menu">
+            <div class="category-container">
+
+                <div class="category-item item-3d" data-gallery="sophomore-3d">
+                    <img src="img/大二選項01.png" alt="3D Modeling">
+                </div>
+
+                <div class="category-item item-painting" data-gallery="sophomore-painting">
+                    <img src="img/大二選項02.png" alt="Digital Painting">
+                </div>
+
+                <div class="category-item item-design" data-gallery="sophomore-design">
+                    <img src="img/大二選項03.png" alt="Design">
+                </div>
+
+                <div class="category-item item-hand" data-gallery="sophomore-hand">
+                    <img src="img/大二選項04.png" alt="hand-drawn">
+                </div>
+
+                <div class="category-item item-beyond" data-gallery="sophomore-beyond">
+                    <img src="img/大二選項05.png" alt="beyond the class">
+                </div>
+
+                <div class="category-item item-ui" data-gallery="sophomore-ui">
+                    <img src="img/大二選項06.png" alt="ui design">
+                </div>
+
+            </div>
+        </section>
+
+        <section id="junior-menu">
+            <div class="category-container">
+
+                <div class="category-item item-design" data-gallery="junior-design">
+                    <img src="img/大三選項01.png" alt="Design">
+                </div>
+
+                <div class="category-item item-painting" data-gallery="junior-painting">
+                    <img src="img/大三選項02.png" alt="Digital Painting">
+                </div>
+
+                <div class="category-item item-beyond" data-gallery="junior-beyond">
+                    <img src="img/大三選項03.png" alt="beyond the class">
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="lightbox-close" id="lightboxClose">×</button>
+
+        <button class="lightbox-prev" id="lightboxPrev">❮</button>
+
+        <img src="" alt="" id="lightboxImage">
+
+        <button class="lightbox-next" id="lightboxNext">❯</button>
+
+        <p class="lightbox-count" id="lightboxCount"></p>
+
+    </div>
+
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top" aria-label="Back to top">
+        ↑
+    </a>
+
+    <script src="works.js"></script>
+
+</body>
+
+</html>
+<!-- Back to Top Button -->
+<a href="#top" class="back-to-top" aria-label="Back to top">
+    ↑
+</a>
+<script src="works.js"></script>
+</body>
+
+</html>
